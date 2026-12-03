@@ -1,0 +1,9 @@
+esbenp.prettier-vscode
+ms-dotnettools.csharp
+ms-dotnettools.vscode-dotnet-runtime
+ms-python.autopep8
+ms-python.black-formatter
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-pylance
+ms-python.vscode-python-envs
